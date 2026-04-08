@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Bryant  <br>💻 Computer Science student  <br>🚀 Interested in C programming, systems and problem solving  <br>📚 Currently learning data structures and algorithms  
+👋 Hi, I'm Santiago  <br>💻 Computer Science student  <br>🚀 Interested in C programming, systems and problem solving  <br>📚 Currently learning data structures and algorithms  
 
 
 ## 🌐 Socials:
